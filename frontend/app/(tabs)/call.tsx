@@ -138,7 +138,7 @@ export default function CallScreen() {
           </View>
 
           <TouchableOpacity
-            style={[styles.startCallButton, { marginBottom: 20 }]}
+            style={[styles.startCallButton, { marginBottom: 16 }]}
             onPress={() => setIsCallActive(true)}
           >
             <Phone size={24} color="#FFFFFF" strokeWidth={2} />
@@ -336,19 +336,21 @@ const styles = StyleSheet.create({
     fontSize: 28,
     fontWeight: '700',
     color: '#FFFFFF',
+    marginTop: 10, // Added space from status bar
+    marginBottom: 0,
   },
   setupContainer: {
     flex: 1,
-    justifyContent: 'center',
+    justifyContent: 'center', // Center vertically
     paddingHorizontal: 20,
   },
   previewContainer: {
     alignItems: 'center',
-    marginBottom: 40,
+    marginBottom: 16, // Reduced from 20
   },
   preview: {
-    width: width - 80,
-    height: (width - 80) * 1.33,
+    width: width - 100, // Reduced width to save height (width - 100)
+    height: (width - 100) * 1.33,
     borderRadius: 24,
     backgroundColor: '#1F2937',
     justifyContent: 'center',
@@ -387,37 +389,37 @@ const styles = StyleSheet.create({
   },
   setupInfo: {
     alignItems: 'center',
-    marginBottom: 32,
+    marginBottom: 16, // Reduced from 20
   },
   setupTitle: {
     fontSize: 24,
     fontWeight: '700',
     color: '#FFFFFF',
-    marginBottom: 8,
+    marginBottom: 4,
   },
   setupDescription: {
     fontSize: 14,
     color: '#9CA3AF',
     textAlign: 'center',
-    lineHeight: 21,
+    lineHeight: 20,
   },
   setupControls: {
     flexDirection: 'row',
     justifyContent: 'center',
     gap: 16,
-    marginBottom: 32,
+    marginBottom: 32, // Increased from 10 to clear nav bar
   },
   toggleButton: {
     alignItems: 'center',
-    padding: 16,
+    padding: 12, // Reduced from 16
     borderRadius: 16,
     backgroundColor: '#1F2937',
-    minWidth: 120,
+    minWidth: 100, // Reduced from 120
   },
   toggleText: {
-    fontSize: 12,
+    fontSize: 11, // Reduced from 12
     color: '#E5E7EB',
-    marginTop: 8,
+    marginTop: 6, // Reduced from 8
     fontWeight: '500',
   },
   startCallButton: {

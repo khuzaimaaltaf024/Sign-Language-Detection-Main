@@ -1,4 +1,4 @@
-# FastAPI and server dependencies
+# FastAPI and server
 fastapi==0.104.1
 uvicorn[standard]==0.24.0
 python-multipart==0.0.6
@@ -8,42 +8,12 @@ websockets==12.0
 pydantic==2.5.0
 pydantic-settings==2.1.0
 
-# Image and video processing
+# Image processing
 opencv-python==4.8.1.78
-Pillow==10.1.0
 numpy==1.24.3
-mediapipe==0.10.9
 
-# HTTP requests and API calls
-requests==2.31.0
-httpx==0.25.2
-google-genai==0.2.0
-
-# Logging and monitoring
-python-json-logger==2.0.7
+# WebSocket client (for OpenAI Realtime API)
+websocket-client==1.7.0
 
 # Environment management
 python-dotenv==1.0.0
-
-# Optional: Database support (for future use)
-sqlalchemy==2.0.23
-alembic==1.13.1
-
-# Optional: Redis support (for caching)
-redis==5.0.1
-
-# Text-to-Speech
-elevenlabs==0.2.26
-
-# Optional: Authentication (for future use)
-python-jose[cryptography]==3.3.0
-passlib[bcrypt]==1.7.4
-
-# Development dependencies
-pytest==7.4.3
-pytest-asyncio==0.21.1
-black==23.11.0
-flake8==6.1.0
-
-# Streamlit (keep for demo app)
-streamlit==1.28.1
